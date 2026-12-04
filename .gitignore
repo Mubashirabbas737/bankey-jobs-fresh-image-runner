@@ -1,0 +1,26 @@
+# OCI credentials and private keys
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+bankey-jobs-oci*
+oci_api_key*
+.oci/
+config
+.env
+.env.*
+*.secret
+secrets*.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
